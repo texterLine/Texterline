@@ -1,174 +1,172 @@
-
-
 <p align="center">
-  <img width="100%" src="https://cdn.discordapp.com/attachments/1483894224490332295/1576319485109993512/rn_image_picker_lib_temp_7d1475c6-4027-4c79-9ec8-54cede99ad18.png?ex=6b0c7d6b&is=6b0b2beb&hm=7d533bfdb14982a9c47d516f04b843c4536353e1ed1d6103108fa2d3c24ab2c6&" alt="texterLine logo" />
+  <img width="100%" src="https://cdn.discordapp.com/attachments/1483894224490332295/1576319485109993512/rn_image_picker_lib_temp_7d1475c6-4027-4c79-9ec8-54cede99ad18.png?ex=6b0c7d6b&is=6b0b2beb&hm=7d533bfdb14982a9c47d516f04b843c4536353e1ed1d6103108fa2d3c24ab2c6&" alt="Logo de texterLine" />
 </p><p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=14&duration=2500&pause=900&color=C4A7FF&center=true&vCenter=true&width=650&lines=Minecraft+Bedrock+Developer;HCF+Server+Development;Server+Software+Engineering;Go+%2F+Core+Modification;Modifying.+Improving.+Building." />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=14&duration=2500&pause=900&color=C4A7FF&center=true&vCenter=true&width=650&lines=Desarrollador+de+Minecraft+Bedrock;Desarrollo+de+servidores+HCF;Ingeniería+de+software+para+servidores;Modificación+de+cores+en+Go;Modificar.+Mejorar.+Construir." />
 </p><p align="center">
-  <img src="https://img.shields.io/badge/DEVELOPER-texterLine-7C3AED?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/ECOSYSTEM-Minecraft%20Bedrock-9333EA?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/LANGUAGE-Go-06B6D4?style=for-the-badge&logo=go&logoColor=white" />
+  <img src="https://img.shields.io/badge/DESARROLLADOR-texterLine-7C3AED?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/ECOSISTEMA-Minecraft%20Bedrock-9333EA?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/LENGUAJE-Go-06B6D4?style=for-the-badge&logo=go&logoColor=white" />
 </p><p align="center">
   <img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:4C1D95,25:7C3AED,50:C084FC,75:9333EA,100:06B6D4" width="100%" />
-</p>"01" — WHO AM I?
+</p>"01" — ¿QUIÉN SOY?
 
 <p align="right">
-  <img src="https://cdn.discordapp.com/attachments/1483894224490332295/1576328005163425832/objeto_13.png?ex=6b0c855b&is=6b0b33db&hm=5ed0dbe41d4721820f342dd9dcbe00640d209159e0630cfe6bec8c85de77f476&" width="115" alt="Purple decorative element" />
-</p>I'm texterLine, a developer interested in software engineering and the Minecraft Bedrock ecosystem.
+  <img src="https://cdn.discordapp.com/attachments/1483894224490332295/1576328005163425832/objeto_13.png?ex=6b0c855b&is=6b0b33db&hm=5ed0dbe41d4721820f342dd9dcbe00640d209159e0630cfe6bec8c85de77f476&" width="115" alt="Elemento decorativo morado" />
+</p>Soy texterLine, un desarrollador interesado en la ingeniería de software y el ecosistema de Minecraft Bedrock.
 
-My main focus is server-side development, particularly HCF environments, custom server cores and Minecraft Bedrock server software.
+Mi principal enfoque es el desarrollo del lado del servidor, especialmente en entornos HCF, cores personalizados y software para servidores de Minecraft Bedrock.
 
-I enjoy exploring how software works internally, understanding existing architectures and finding ways to adapt code to different requirements.
+Me gusta explorar cómo funciona el software internamente, comprender las arquitecturas existentes y encontrar formas de adaptar el código a diferentes necesidades.
 
-For me, development is not just about making something work. It is also about understanding the system behind it, improving its implementation and building something that serves a clear purpose.
+Para mí, desarrollar no consiste únicamente en hacer que algo funcione. También implica comprender el sistema que hay detrás, mejorar su implementación y construir algo que cumpla un propósito claro.
 
-Areas that define my work
+Áreas que definen mi trabajo
 
-- Minecraft Bedrock server development.
-- HCF server environments and infrastructure.
-- Server core modification and customization.
-- Go-based software projects.
-- Code analysis and implementation improvements.
-- Server architecture and networking concepts.
-- Performance investigation and software maintenance.
+- Desarrollo de servidores Minecraft Bedrock.
+- Entornos HCF e infraestructura de servidores.
+- Modificación y personalización de cores.
+- Proyectos de software desarrollados en Go.
+- Análisis de código y mejoras de implementación.
+- Arquitectura de servidores y conceptos de redes.
+- Análisis de rendimiento y mantenimiento de software.
 
 ---
 
-"02" — MY DEVELOPMENT APPROACH
+"02" — MI FORMA DE DESARROLLAR
 
 <p align="center">
-  <img src="https://cdn.discordapp.com/attachments/1483894224490332295/1576328006081708163/objeto_20.png?ex=6b0c855b&is=6b0b33db&hm=8a7907308c1e06ae8fd99025973ac875dc99c22b4d616769487e9738e2a03523&" width="105" align="right" alt="Purple decorative element" />
-</p>I approach development through investigation, experimentation and continuous improvement.
+  <img src="https://cdn.discordapp.com/attachments/1483894224490332295/1576328006081708163/objeto_20.png?ex=6b0c855b&is=6b0b33db&hm=8a7907308c1e06ae8fd99025973ac875dc99c22b4d616769487e9738e2a03523&" width="105" align="right" alt="Elemento decorativo morado" />
+</p>Mi enfoque de desarrollo se basa en la investigación, la experimentación y la mejora continua.
 
-I believe that understanding an existing project is an important part of creating better software. Instead of modifying code without understanding it, I prefer to study its structure, identify how its components interact and then make changes according to the project's needs.
+Considero que comprender un proyecto existente es una parte importante para crear mejor software. En lugar de modificar código sin entenderlo, prefiero estudiar su estructura, identificar cómo interactúan sus componentes y realizar cambios de acuerdo con las necesidades del proyecto.
 
-Stage| What it means
-"01" Understand| Learn how the original software works.
-"02" Investigate| Examine its architecture and implementation.
-"03" Modify| Adapt existing systems and code.
-"04" Improve| Work toward cleaner and more efficient solutions.
-"05" Validate| Test changes and examine their behavior.
+Etapa| Significado
+01 — Comprender| Conocer cómo funciona el software original.
+02 — Investigar| Examinar su arquitectura e implementación.
+03 — Modificar| Adaptar sistemas y código existentes.
+04 — Mejorar| Trabajar en soluciones más limpias y eficientes.
+05 — Validar| Probar los cambios y analizar su comportamiento.
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:9333EA,50:C084FC,100:6D28D9" width="80%" />
-</p>"03" — MAIN PROJECT / EXYULINE SOFTWARE
+</p>"03" — PROYECTO PRINCIPAL / EXYULINE SOFTWARE
 
 <h2 align="center">EXYULINE</h2><p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&height=75&text=SERVER%20SOFTWARE&fontSize=24&fontColor=FFFFFF&fontAlign=50&fontAlignY=55&color=0:1E103B,45:6D28D9,100:4C1D95&animation=fadeIn" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=rect&height=75&text=SOFTWARE%20PARA%20SERVIDORES&fontSize=24&fontColor=FFFFFF&fontAlign=50&fontAlignY=55&color=0:1E103B,45:6D28D9,100:4C1D95&animation=fadeIn" width="100%" />
 </p><p align="center">
   <a href="https://github.com/texterLine/ExyuLine">
-    <img src="https://img.shields.io/badge/EXPLORE_EXYULINE-OPEN_REPOSITORY-8B5CF6?style=for-the-badge&logo=github&logoColor=white" />
+    <img src="https://img.shields.io/badge/EXPLORAR_EXYULINE-VER_REPOSITORIO-8B5CF6?style=for-the-badge&logo=github&logoColor=white" />
   </a>
-</p>ExyuLine Software is a modified and improved version of "Dragonfly" (https://github.com/df-mc/dragonfly), an open-source Minecraft Bedrock server software written in Go.
+</p>ExyuLine Software es una versión modificada y mejorada de "Dragonfly" (https://github.com/df-mc/dragonfly), un software de código abierto para servidores de Minecraft Bedrock escrito en Go.
 
-It uses Dragonfly's existing codebase as its foundation. The project focuses on adapting, modifying and improving that foundation for its intended server environments.
+Utiliza el código existente de Dragonfly como base. El proyecto se enfoca en adaptar, modificar y mejorar esa base para los entornos de servidor a los que está destinado.
 
-ExyuLine is part of my work around Minecraft Bedrock server software, where the goal is to develop a distinct implementation based on an existing open-source project rather than claim an entirely original codebase.
+ExyuLine forma parte de mi trabajo con software para servidores de Minecraft Bedrock. El objetivo es desarrollar una implementación con identidad propia a partir de un proyecto de código abierto existente, sin afirmar que se trata de una base de código creada completamente desde cero.
 
-Project information
+Información del proyecto
 
-Property| Details
+Propiedad| Detalles
 Software| ExyuLine
-Original foundation| Dragonfly
-Main language| Go
-Ecosystem| Minecraft Bedrock
-Category| Server software
-Development focus| Modification and improvement
-Repository| "texterLine/ExyuLine" (https://github.com/texterLine/ExyuLine)
+Base original| Dragonfly
+Lenguaje principal| Go
+Ecosistema| Minecraft Bedrock
+Categoría| Software para servidores
+Enfoque de desarrollo| Modificación y mejora
+Repositorio| "texterLine/ExyuLine" (https://github.com/texterLine/ExyuLine)
 
-What is ExyuLine about?
+¿De qué trata ExyuLine?
 
-- Building upon Dragonfly's existing implementation.
-- Modifying software components for project requirements.
-- Exploring server architecture and internal systems.
-- Improving and maintaining the modified codebase.
-- Investigating software behavior and resource usage.
-- Developing a separate identity for the project.
+- Construir sobre la implementación existente de Dragonfly.
+- Modificar componentes del software según las necesidades del proyecto.
+- Explorar la arquitectura del servidor y sus sistemas internos.
+- Mejorar y mantener la base de código modificada.
+- Investigar el comportamiento del software y el uso de recursos.
+- Desarrollar una identidad independiente para el proyecto.
 
 <p align="center">
-  <img src="https://cdn.discordapp.com/attachments/1483894224490332295/1576327888817365122/objeto_08.png?ex=6b0c853f&is=6b0b33bf&hm=01cd25e6f1c73f08dfa1b3b529f2ddff74060a0587c9fe4714a9e7076f20f683&" width="125" alt="Purple decorative element" />
-</p>"04" — MINECRAFT BEDROCK DEVELOPMENT
+  <img src="https://cdn.discordapp.com/attachments/1483894224490332295/1576327888817365122/objeto_08.png?ex=6b0c853f&is=6b0b33bf&hm=01cd25e6f1c73f08dfa1b3b529f2ddff74060a0587c9fe4714a9e7076f20f683&" width="125" alt="Elemento decorativo morado" />
+</p>"04" — DESARROLLO PARA MINECRAFT BEDROCK
 
-Minecraft Bedrock server development involves more than simply running a server. It requires understanding how different components work together to provide a stable environment for players.
+El desarrollo de servidores de Minecraft Bedrock implica mucho más que simplemente ejecutar un servidor. Requiere comprender cómo trabajan los diferentes componentes en conjunto para ofrecer un entorno estable a los jugadores.
 
-My interests within this ecosystem include:
+Mis intereses dentro de este ecosistema incluyen:
 
 <table>
 <tr>
-<td width="50%" valign="top">SERVER SOFTWARE
+<td width="50%" valign="top">SOFTWARE PARA SERVIDORES
 
-Understanding the software responsible for hosting and managing Minecraft Bedrock worlds, connections and server-side behavior.
+Comprender el software encargado de alojar y administrar mundos, conexiones y comportamientos del lado del servidor en Minecraft Bedrock.
 
-SERVER CORES
+CORES DE SERVIDOR
 
-Working with existing cores, adapting implementations and exploring how custom systems can be integrated.
+Trabajar con cores existentes, adaptar implementaciones y explorar cómo integrar sistemas personalizados.
 
 </td>
-<td width="50%" valign="top">HCF ENVIRONMENTS
+<td width="50%" valign="top">ENTORNOS HCF
 
-Working around the infrastructure and software requirements of HCF-style Minecraft servers.
+Trabajar con la infraestructura y los requisitos de software de los servidores de Minecraft basados en HCF.
 
-NETWORKING
+REDES Y COMUNICACIÓN
 
-Exploring communication between clients and servers, packet handling and network-related concepts.
+Explorar la comunicación entre clientes y servidores, el procesamiento de paquetes y los conceptos relacionados con redes.
 
 </td>
 </tr>
-</table>"05" — TECHNICAL INTERESTS
+</table>"05" — INTERESES TÉCNICOS
 
 <p align="right">
-  <img src="https://cdn.discordapp.com/attachments/1483894224490332295/1576328005540782201/objeto_15.png?ex=6b0c855b&is=6b0b33db&hm=7ec3d48e31f906f59ef212ba3ffef8ffd3a8cdb23c139ea2caac89ff5f40148d&" width="105" alt="Purple decorative element" />
-</p>These are technical areas related to the kind of software I work with and want to understand more deeply.
+  <img src="https://cdn.discordapp.com/attachments/1483894224490332295/1576328005540782201/objeto_15.png?ex=6b0c855b&is=6b0b33db&hm=7ec3d48e31f906f59ef212ba3ffef8ffd3a8cdb23c139ea2caac89ff5f40148d&" width="105" alt="Elemento decorativo morado" />
+</p>Estas son áreas técnicas relacionadas con el tipo de software en el que trabajo y que quiero comprender con mayor profundidad.
 
 <details>
-<summary><b>01 / Go programming</b></summary>Go is the primary language associated with ExyuLine and its Dragonfly foundation.
+<summary><b>01 / Programación en Go</b></summary>Go es el lenguaje principal asociado con ExyuLine y su base original Dragonfly.
 
-Areas of interest include:
+Áreas de interés:
 
-- Code organization and packages.
-- Concurrency and goroutines.
-- Memory management.
-- Error handling.
-- Testing and maintainability.
-
-</details><details>
-<summary><b>02 / Server architecture</b></summary>Understanding how server components are structured and how they communicate with each other.
-
-- Internal software organization.
-- Server lifecycle.
-- Component interaction.
-- Configuration and system behavior.
+- Organización del código y paquetes.
+- Concurrencia y goroutines.
+- Gestión de memoria.
+- Manejo de errores.
+- Pruebas y mantenibilidad.
 
 </details><details>
-<summary><b>03 / Networking and communication</b></summary>Exploring how Minecraft Bedrock clients communicate with server software.
+<summary><b>02 / Arquitectura de servidores</b></summary>Comprender cómo están estructurados los componentes de un servidor y cómo se comunican entre sí.
 
-- Client-server communication.
-- Network traffic.
-- Packet processing.
-- Connection management.
-
-</details><details>
-<summary><b>04 / Performance investigation</b></summary>Understanding how software behaves under different workloads.
-
-- CPU utilization.
-- Memory consumption.
-- Network traffic.
-- Startup time.
-- Concurrent player workloads.
-- Profiling and performance analysis.
+- Organización interna del software.
+- Ciclo de vida del servidor.
+- Interacción entre componentes.
+- Configuración y comportamiento del sistema.
 
 </details><details>
-<summary><b>05 / Software maintenance</b></summary>Keeping modified code understandable and manageable.
+<summary><b>03 / Redes y comunicación</b></summary>Explorar cómo se comunican los clientes de Minecraft Bedrock con el software del servidor.
 
-- Reviewing code changes.
-- Identifying implementation issues.
-- Maintaining compatibility.
-- Testing modifications.
-- Improving code structure.
+- Comunicación cliente-servidor.
+- Tráfico de red.
+- Procesamiento de paquetes.
+- Administración de conexiones.
+
+</details><details>
+<summary><b>04 / Análisis de rendimiento</b></summary>Comprender cómo se comporta el software bajo diferentes cargas de trabajo.
+
+- Uso de CPU.
+- Consumo de memoria.
+- Tráfico de red.
+- Tiempo de inicio.
+- Cargas de trabajo con jugadores concurrentes.
+- Perfilado y análisis de rendimiento.
+
+</details><details>
+<summary><b>05 / Mantenimiento de software</b></summary>Mantener el código modificado comprensible y fácil de administrar.
+
+- Revisión de cambios en el código.
+- Identificación de problemas de implementación.
+- Mantenimiento de compatibilidad.
+- Pruebas de modificaciones.
+- Mejora de la estructura del código.
 
 </details>---
 
-"06" — TECHNOLOGY STACK
+"06" — TECNOLOGÍAS
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=go,git,github,linux&theme=dark" />
@@ -179,61 +177,61 @@ Areas of interest include:
   <img src="https://img.shields.io/badge/LINUX-8B5CF6?style=flat-square&logo=linux&logoColor=white" />
 </p><p align="center">
   <img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:6D28D9,50:C084FC,100:9333EA" width="85%" />
-</p>"07" — SOFTWARE ENGINEERING PRINCIPLES
+</p>"07" — PRINCIPIOS DE INGENIERÍA DE SOFTWARE
 
-I value these principles when working with existing and modified software:
+Valoro los siguientes principios al trabajar con software existente y modificado:
 
-Principle| Meaning
-Clarity| Code should be understandable.
-Structure| Components should have a clear purpose.
-Consistency| Changes should follow the project's conventions.
-Reliability| Modifications should be validated through testing.
-Efficiency| Resource usage and implementation should be investigated.
-Maintainability| Software should remain manageable as it evolves.
+Principio| Significado
+Claridad| El código debe ser comprensible.
+Estructura| Los componentes deben tener un propósito definido.
+Consistencia| Los cambios deben respetar las convenciones del proyecto.
+Confiabilidad| Las modificaciones deben validarse mediante pruebas.
+Eficiencia| Se debe investigar el uso de recursos y la implementación.
+Mantenibilidad| El software debe seguir siendo fácil de administrar a medida que evoluciona.
 
-"08" — CURRENT PROJECT FOCUS
+"08" — ENFOQUE ACTUAL DEL PROYECTO
 
 <p align="center">
-  <img src="https://cdn.discordapp.com/attachments/1483894224490332295/1576328007076028556/objeto_26.png?ex=6b0c855b&is=6b0b33db&hm=317335e298c453f06ac22c49750e97631bf26b85c0c710b88e1d52b91646b8ff&" width="115" align="right" alt="Purple decorative element" />
-</p>My central software project is ExyuLine.
+  <img src="https://cdn.discordapp.com/attachments/1483894224490332295/1576328007076028556/objeto_26.png?ex=6b0c855b&is=6b0b33db&hm=317335e298c453f06ac22c49750e97631bf26b85c0c710b88e1d52b91646b8ff&" width="115" align="right" alt="Elemento decorativo morado" />
+</p>Mi proyecto principal de software es ExyuLine.
 
-The main areas connected to this work are:
+Las principales áreas relacionadas con este trabajo son:
 
-- Working with the Dragonfly-based codebase.
-- Understanding existing server components.
-- Making project-specific modifications.
-- Exploring possible implementation improvements.
-- Maintaining the software as it evolves.
+- Trabajar con la base de código derivada de Dragonfly.
+- Comprender los componentes existentes del servidor.
+- Realizar modificaciones específicas para el proyecto.
+- Explorar posibles mejoras de implementación.
+- Mantener el software a medida que evoluciona.
 
-For actual performance comparisons, measurements such as CPU usage, RAM, network traffic, startup time and concurrent players should be obtained through controlled tests rather than estimates.
+Para realizar comparaciones reales de rendimiento, se deben obtener mediciones como uso de CPU, RAM, tráfico de red, tiempo de inicio y jugadores concurrentes mediante pruebas controladas, en lugar de utilizar estimaciones.
 
-"09" — PROJECT DIRECTORY
+"09" — REPOSITORIOS
 
 <p align="center">
   <a href="https://github.com/texterLine/ExyuLine">
     <img src="https://img.shields.io/badge/01-EXYULINE_SOFTWARE-7C3AED?style=for-the-badge&logo=github&logoColor=white" />
   </a>
 </p><p align="center">
-  <sub>Modified Dragonfly-based Minecraft Bedrock server software.</sub>
+  <sub>Software para servidores Minecraft Bedrock basado en Dragonfly y modificado.</sub>
 </p><p align="center">
   <a href="https://github.com/texterLine?tab=repositories">
-    <img src="https://img.shields.io/badge/EXPLORE-ALL_REPOSITORIES-6D28D9?style=for-the-badge&logo=github&logoColor=white" />
+    <img src="https://img.shields.io/badge/EXPLORAR-TODOS_LOS_REPOSITORIOS-6D28D9?style=for-the-badge&logo=github&logoColor=white" />
   </a>
-</p>"10" — CONNECT & EXPLORE
+</p>"10" — CONECTAR Y EXPLORAR
 
 <p align="center">
   <a href="https://github.com/texterLine">
     <img src="https://img.shields.io/badge/GITHUB-texterLine-6D28D9?style=for-the-badge&logo=github&logoColor=white" />
   </a>
   <a href="https://github.com/texterLine/ExyuLine">
-    <img src="https://img.shields.io/badge/PROJECT-ExyuLine-8B5CF6?style=for-the-badge&logo=github&logoColor=white" />
+    <img src="https://img.shields.io/badge/PROYECTO-ExyuLine-8B5CF6?style=for-the-badge&logo=github&logoColor=white" />
   </a>
 </p>---
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&height=130&section=footer&color=0:2E1065,35:6D28D9,70:9333EA,100:09090B" width="100%" />
 </p><p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=13&duration=3000&pause=1200&color=C4A7FF&center=true&vCenter=true&width=520&lines=UNDERSTAND+THE+CODE.;CHANGE+THE+SYSTEM.;BUILD+SOMETHING+BETTER." />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=13&duration=3000&pause=1200&color=C4A7FF&center=true&vCenter=true&width=520&lines=COMPRENDER+EL+CÓDIGO.;TRANSFORMAR+EL+SISTEMA.;CONSTRUIR+ALGO+MEJOR." />
 </p><p align="center">
-  <sub>© texterLine — Minecraft Bedrock Software Development</sub>
+  <sub>© texterLine — Desarrollo de software para Minecraft Bedrock</sub>
 </p>
